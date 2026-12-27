@@ -551,11 +551,17 @@ if [ -f version ]; then
   ui_printfile version;
   ui_print " ";
 fi;
-ui_print " " "AnyKernel3 by osm0sis @ xda-developers & EnderPhantomWing @ Github" " ";
+ui_print " " "AnyKernel3 by osm0sis @ xda-developers" " ";
 
 sleep 0.5
 
-ui_print " " "PFGM00 Kernel Builder: GitHub@EnderPhantomWing" " ";
+ui_print " " "PFGM00 Kernel Repo: https://github.com/EnderPhantomWing/kernel_oppo_mt6833" " ";
+ui_print " " "Thanks to(ranked by commit order): " " ";
+ui_print " " "Asgore-Dreemur (Coolapk@InnoBit)" " ";
+ui_print " " "LF-Repo (Coolapk@ColdWindy冷风)" " ";
+ui_print " " "EnderPhantomWing (Coolapk@Ender0948)" " ";
+ui_print " " "JustLikeCheese (Coolapk@TheCheese)" " ";
+ui_print " " "zmf209 (Coolapk@zmzzfghh)" " ";
 
 sleep 1.0
 
